@@ -20,7 +20,7 @@ The type can have one of the following values:
 ### Ping
 Not found yet!
 ## Example of getting content
-Input: b"SAMP\x7f\x00\x00\x01\xd2\x04i" <==> [83, 65, 77, 80, 127, 0, 0, 1, 210, 4, 105]
-Output: b'SAMP\x7f\x00\x00\x01\xd2\x04i\x00\x00\x00d\x00\x17\x00\x00\x00Roleplay Server [0.3.7]\r\x00\x00\x00GameMode Name\x07\x00\x00\x00English'
+Input: `b"SAMP\x7f\x00\x00\x01\xd2\x04i" <==> [83, 65, 77, 80, 127, 0, 0, 1, 210, 4, 105]` \
+Output: `b'SAMP\x7f\x00\x00\x01\xd2\x04i\x00\x00\x00d\x00\x17\x00\x00\x00Roleplay Server [0.3.7]\r\x00\x00\x00GameMode Name\x07\x00\x00\x00English'`
 
 
