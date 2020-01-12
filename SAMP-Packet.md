@@ -1,5 +1,5 @@
 # SAMP Packet
-This packet is used by samp client to interface with the sever.
+This packet is used by samp client gui to interface with the server.
 ## Header
 The type can have one of the following values:
 * 'i': server information
