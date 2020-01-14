@@ -1,5 +1,6 @@
 # SAMP Packet
-This packet is used by samp client gui to interface with the server.
+This packet is used by samp client gui to interface with the server.\
+Reference: [wiki.sa-mp.com/wiki/Query_Mechanism](https://wiki.sa-mp.com/wiki/Query_Mechanism)
 ## Header
 The type can have one of the following values:
 * 'i': server information
